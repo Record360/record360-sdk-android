@@ -1,9 +1,9 @@
-[![Version](https://img.shields.io/badge/Record360SDK-4.31.0-success)](https://github.com/Record360/record360-sdk-android/packages/1655552?version=4.31.0)
+[![Version](https://img.shields.io/badge/Record360SDK-4.33.0-success)](https://github.com/Record360/record360-sdk-android/packages/1655552?version=4.33.0)
 
 Record360 Android SDK
 ==================
 
-Last updated on – Nov 3rd, 2026
+Last updated on – Dec 10th, 2026
 
 # Introduction
 
@@ -89,7 +89,7 @@ Modify your App build.gradle (App Level) file in which you want to import the SD
         }
         
         dependencies {
-            implementation 'com.record360.sdk:android-sdk:4.31.0'
+            implementation 'com.record360.sdk:android-sdk:4.33.0'
             implementation 'androidx.multidex:multidex:2.0.1'
             coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
         }
@@ -506,6 +506,10 @@ A simple pattern is to read on resume and act on anything that needs attention:
 ```
 
 # Changelog
+## Version 4.33.0 (Dec 10th, 2026)
+- Various crash fixes
+- SDK now targets Android 37 
+
 ## Version 4.31.0 (November 3rd, 2026)
 - Breaking: `onInspectionComplete` and `onInspectionUploaded` now deliver an `InspectionRecord` instead of a JSON string. `onInspectionComplete` carries the inspection JSON built on the device, in the same v3 shape the upload returns, so your app has the data before the upload runs. See [The inspection record](#the-inspection-record).
 - New read API: `Record360SDK.inspections()`, `inspections(InspectionStatus...)` and `inspection(nonce)` return what the device knows about every inspection, with a status and a failure reason. See [Reading inspection state](#reading-inspection-state).
